@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopping Cart</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f9f9f9;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .cart-container {
+      max-width: 800px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #eee;
+      padding: 15px 0;
+    }
+
+    .cart-item img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      margin-right: 20px;
+      border-radius: 6px;
+    }
+
+    .item-info {
+      display: flex;
+      align-items: center;
+      flex: 2;
+    }
+
+    .item-details {
+      flex-grow: 1;
+    }
+
+    .item-name {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .quantity {
+      width: 60px;
+      padding: 5px;
+    }
+
+    .price {
+      width: 100px;
+      text-align: right;
+    }
+
+    .total {
+      text-align: right;
+      font-size: 1.2em;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+
+    .checkout-btn {
+      background-color: #28a745;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      float: right;
+      margin-top: 20px;
+    }
+
+    .checkout-btn:hover {
+      background-color: #218838;
+    }
+  </style>
+</head>
+ <nav>
+    <a href="Home.html">Home</a>
+  </nav>
+<body>
+
+  <h2>Your Shopping Cart</h2>
+
+  <div class="cart-container">
+
+    <div class="cart-item">
+      <div class="item-info">
+        <img src="https://via.placeholder.com/80" alt="Product Image">
+        <div class="item-details">
+          <div class="item-name">Product Name 1</div>
+          <input type="number" class="quantity" value="1" min="1">
+        </div>
+      </div>
+      <div class="price">$19.99</div>
+    </div>
+
+    <div class="cart-item">
+      <div class="item-info">
+        <img src="https://via.placeholder.com/80" alt="Product Image">
+        <div class="item-details">
+          <div class="item-name">Product Name 2</div>
+          <input type="number" class="quantity" value="2" min="1">
+        </div>
+      </div>
+      <div class="price">$39.98</div>
+    </div>
+
+    <div class="total">
+      Total: $59.97
+    </div>
+
+    <button class="checkout-btn">Proceed to Checkout</button>
+
+  </div>
+
+</body>
+</html>

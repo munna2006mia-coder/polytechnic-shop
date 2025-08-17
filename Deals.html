@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Deals</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      padding: 40px;
+      margin: 0;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .deals-container {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .deal-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      width: 280px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.2s ease;
+      cursor: pointer;
+    }
+    .deal-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    }
+    .deal-image {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+    .deal-title {
+      font-size: 1.2em;
+      margin-bottom: 10px;
+      color: #333;
+    }
+    .deal-price {
+      font-size: 1.1em;
+      font-weight: bold;
+      color: #e63946;
+      margin-bottom: 10px;
+    }
+    .deal-desc {
+      font-size: 0.9em;
+      color: #666;
+      margin-bottom: 15px;
+    }
+    .deal-btn {
+      background-color: #1d3557;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 6px;
+      font-size: 1em;
+      cursor: pointer;
+    }
+    .deal-btn:hover {
+      background-color: #457b9d;
+    }
+  </style>
+</head>
+ <nav>
+    <a href="Home.html">Home</a>
+  </nav>
+<body>
+
+  <h2>Today's Deals</h2>
+
+  <div class="deals-container">
+    <div class="deal-card">
+      <img src="https://via.placeholder.com/280x160?text=Deal+1" alt="Deal 1" class="deal-image" />
+      <div class="deal-title">Wireless Headphones</div>
+      <div class="deal-price">$49.99 <del>$79.99</del></div>
+      <div class="deal-desc">High-quality wireless headphones with noise cancellation.</div>
+      <button class="deal-btn">Shop Now</button>
+    </div>
+
+    <div class="deal-card">
+      <img src="https://via.placeholder.com/280x160?text=Deal+2" alt="Deal 2" class="deal-image" />
+      <div class="deal-title">Smartwatch</div>
+      <div class="deal-price">$129.99 <del>$199.99</del></div>
+      <div class="deal-desc">Track your fitness and stay connected on the go.</div>
+      <button class="deal-btn">Shop Now</button>
+    </div>
+
+    <div class="deal-card">
+      <img src="https://via.placeholder.com/280x160?text=Deal+3" alt="Deal 3" class="deal-image" />
+      <div class="deal-title">Gaming Chair</div>
+      <div class="deal-price">$199.99 <del>$299.99</del></div>
+      <div class="deal-desc">Ergonomic chair designed for gamers and professionals.</div>
+      <button class="deal-btn">Shop Now</button>
+    </div>
+  </div>
+
+</body>
+</html>
